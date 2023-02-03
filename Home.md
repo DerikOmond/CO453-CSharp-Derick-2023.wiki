@@ -1,8 +1,8 @@
-# Wiki Home Page: Student Name ID: 21900000
+# Wiki Home Page: Derick Omondi ID: 21900000
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: BSc Cyber Security
+## Course: BSc(Hons) Data Science
 A paragraph of your interests in computing and why you enrolled in your course
-## CO453 Lesson : Mon 10:00 Derek
+## CO453 Lesson : Fri 13:00 Derek
 1. [App01: Distance Converter]()   
 2. [App02: BMI Calculator]()   
 3. [App03: Student Marks]()   
